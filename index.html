@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Greizmen Miller | Haute Horlogerie</title>
+  <!-- Optional: a clean, modern font stack close to RD vibe -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@400;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <a href="#hero" class="logo" aria-label="Greizmen Miller Home">
+      GREIZMEN <span id="head-span">MILLER</span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Primary">
+      <button class="nav-link has-mega" id="collectionTrigger" aria-expanded="false"
+        aria-controls="mega-collection">Collection</button>
+      <a class="nav-link" href="#savoir">Savoir-Faire</a>
+      <a class="nav-link" href="#antique">Antique</a>
+      <a class="nav-link" href="#contact">Boutiques / Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#contact" class="btn btn-outline btn-small">GET IN TOUCH</a>
+      <!-- New Menu Toggle Button -->
+      <button class="btn btn-outline btn-small" id="menuToggle" aria-expanded="false" aria-controls="menuOverlay">
+        MENU
+      </button>
+      <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mega Menu (Collection) -->
+    <div class="mega" id="mega-collection" role="region" aria-label="Collection">
+      <div class="mega-inner">
+        <div class="mega-col">
+          <h4>Signature Lines</h4>
+          <a class="mega-item" href="#collection">
+            <img src="assets/midnightBlack.jpg" alt="Midnight Black watch" />
+            <span>Midnight Black</span>
+          </a>
+          <a class="mega-item" href="#collection">
+            <img src="assets/royalGold.jpg" alt="Royal Gold watch" />
+            <span>Royal Gold</span>
+          </a>
+          <a class="mega-item" href="#collection">
+            <img src="assets/whiteGold.jpg" alt="White Gold watch" />
+            <span>White Gold</span>
+          </a>
+        </div>
+
+        <div class="mega-col">
+          <h4>Iconic Pieces</h4>
+          <a class="mega-item" href="#collection">
+            <img src="assets/chronoElite.jpg" alt="Chronograph Elite watch" />
+            <span>Chronograph Elite</span>
+          </a>
+          <a class="mega-item" href="#collection">
+            <img src="assets/vintageLeather.jpg" alt="Vintage Leather watch" />
+            <span>Vintage Leather</span>
+          </a>
+          <a class="mega-item" href="#collection">
+            <img src="assets/classicSilver.jpg" alt="Classic Silver watch" />
+            <span>Classic Silver</span>
+          </a>
+        </div>
+
+        <div class="mega-col">
+          <h4>Highlights</h4>
+          <p class="mega-copy">
+            Bold architecture. High complications. Avant-garde finishing.
+          </p>
+          <a class="btn btn-outline" href="#collection">EXPLORE ALL COLLECTIONS</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Overlay Menu (like Roger Dubuis style) -->
+  <div id="menuOverlay" class="overlay-menu" aria-hidden="true">
+    <button class="overlay-close" id="menuClose" aria-label="Close menu">×</button>
+    <nav class="overlay-nav">
+      <a href="#collection" class="overlay-link">Collection</a>
+      <a href="#antique" class="overlay-link">Antique</a>
+      <a href="#contact" class="overlay-link">Boutiques / Contact</a>
+    </nav>
+  </div>
+
+
+  <!-- Mobile Overlay Menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">×</button>
+    <nav class="mobile-nav">
+      <button class="mobile-link" id="mobileCollectionTrigger" aria-expanded="false"
+        aria-controls="mobileMega">Collection</button>
+      <div class="mobile-mega" id="mobileMega">
+        <a href="#collection">Midnight Black</a>
+        <a href="#collection">Royal Gold</a>
+        <a href="#collection">White Gold</a>
+        <a href="#collection">Chronograph Elite</a>
+        <a href="#collection">Vintage Leather</a>
+        <a href="#collection">Classic Silver</a>
+        <a href="#collection" class="btn btn-outline btn-full">Explore All</a>
+      </div>
+      <a class="mobile-link" href="#savoir">Savoir-Faire</a>
+      <a class="mobile-link" href="#antique">Antique</a>
+      <a class="mobile-link" href="#contact">Boutiques / Contact</a>
+    </nav>
+  </div>
+
+  <!-- Hero -->
+  <section id="hero" class="hero" aria-label="Hero">
+    <video class="hero-video" autoplay muted loop playsinline poster="assets/hero-fallback.jpg">
+      <source src="assets/watch-luxury.mp4" type="video/mp4" />
+      <!-- Fallback handled via CSS background-image -->
+    </video>
+
+    <div class="hero-overlay">
+      <h1 class="hero-title reveal-on-load">GREIZMEN <span>MILLER</span></h1>
+      <p class="hero-sub reveal-on-load delay-1">Haute Horlogerie — Crafted Without Compromise</p>
+      <div class="hero-ctas reveal-on-load delay-2">
+        <a href="#collection" class="btn btn-outline">EXPLORE COLLECTION</a>
+        <a href="#savoir" class="btn btn-outline subtle">DISCOVER SAVOIR-FAIRE</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Savoir-Faire -->
+  <section id="savoir" class="panel">
+    <div class="panel-inner">
+      <h2 class="section-title reveal">SAVOIR-FAIRE</h2>
+      <p class="section-copy reveal delay-1">
+        From skeletonized architecture to hand-finished movements, every timepiece is an expression of audacity and
+        mastery.
+      </p>
+      <div class="features">
+        <div class="feature reveal">
+          <div class="feature-media" style="background-image:url('assets/heritage blue.jpg')"></div>
+          <h3>Architectural Dials</h3>
+          <p>Striking structures with uncompromising readability.</p>
+        </div>
+        <div class="feature reveal delay-1">
+          <div class="feature-media" style="background-image:url('assets/chronoElite.jpg')"></div>
+          <h3>High Complications</h3>
+          <p>Chronographs and tourbillons engineered for performance.</p>
+        </div>
+        <div class="feature reveal delay-2">
+          <div class="feature-media" style="background-image:url('assets/vintageLeather.jpg')"></div>
+          <h3>Finishing & Craft</h3>
+          <p>Hand-chamfered bridges, Côtes de Genève, and perlage.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collection -->
+  <section id="collection" class="panel">
+    <div class="panel-inner">
+      <h2 class="section-title reveal">COLLECTION</h2>
+      <div class="cards">
+        <article class="card reveal">
+          <img src="assets/midnightBlack.jpg" alt="Midnight Black watch" />
+          <h3>Midnight Black</h3>
+          <a href="product.html?name=Midnight%20Black" class="btn btn-outline btn-block">VIEW DETAILS</a>
+        </article>
+        <article class="card reveal delay-1">
+          <img src="assets/royalGold.jpg" alt="Royal Gold watch" />
+          <h3>Royal Gold</h3>
+          <a href="product.html?name=Royal%20Gold" class="btn btn-outline btn-block">VIEW DETAILS</a>
+        </article>
+        <article class="card reveal delay-2">
+          <img src="assets/whiteGold.jpg" alt="White Gold watch" />
+          <h3>White Gold</h3>
+          <a href="product.html?name=White%20Gold" class="btn btn-outline btn-block">VIEW DETAILS</a>
+        </article>
+        <article class="card reveal">
+          <img src="assets/chronoElite.jpg" alt="Chronograph Elite watch" />
+          <h3>Chronograph Elite</h3>
+          <a href="product.html?name=Chronograph%20Elite" class="btn btn-outline btn-block">VIEW DETAILS</a>
+        </article>
+        <article class="card reveal delay-1">
+          <img src="assets/vintageLeather.jpg" alt="Vintage Leather watch" />
+          <h3>Vintage Leather</h3>
+          <a href="product.html?name=Vintage%20Leather" class="btn btn-outline btn-block">VIEW DETAILS</a>
+        </article>
+        <article class="card reveal delay-2">
+          <img src="assets/classicSilver.jpg" alt="Classic Silver watch" />
+          <h3>Classic Silver</h3>
+          <a href="product.html?name=Classic%20Silver" class="btn btn-outline btn-block">VIEW DETAILS</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recently Viewed (populated via JS if available) -->
+  <section id="recent" class="panel" aria-hidden="true">
+    <div class="panel-inner">
+      <h2 class="section-title">RECENTLY VIEWED</h2>
+      <div class="cards" id="recentGrid"></div>
+    </div>
+  </section>
+
+  <!-- Antique -->
+  <section id="antique" class="panel">
+    <div class="panel-inner">
+      <h2 class="section-title reveal">ANTIQUE COLLECTION</h2>
+      <div class="cards">
+        <article class="card reveal">
+          <img src="assets/antique.jpg" alt="1890 Pocket Watch" />
+          <h3>1890 Pocket Watch</h3>
+          <a href="product.html?name=1890%20Pocket%20Watch" class="btn btn-outline btn-block">VIEW DETAILS</a>
+        </article>
+        <article class="card reveal delay-1">
+          <img src="assets/antique1.jpg" alt="Victorian Gold watch" />
+          <h3>Victorian Gold</h3>
+          <a href="product.html?name=Victorian%20Gold" class="btn btn-outline btn-block">VIEW DETAILS</a>
+        </article>
+        <article class="card reveal delay-2">
+          <img src="assets/antique3.jpg" alt="Art Deco Classic" />
+          <h3>Art Deco Classic</h3>
+          <a href="product.html?name=Art%20Deco%20Classic" class="btn btn-outline btn-block">VIEW DETAILS</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="panel">
+    <div class="panel-inner">
+      <h2 class="section-title reveal">BOUTIQUES / CONTACT</h2>
+     <form class="contact-form reveal delay-1" action="https://formsubmit.co/11kitturao@gmail.com" method="POST">
+  <div class="form-grid">
+    <div class="field">
+      <label for="name2">Name</label>
+      <input id="name2" type="text" name="name" placeholder="Your Name" required />
+    </div>
+    <div class="field">
+      <label for="email2">Email</label>
+      <input id="email2" type="email" name="email" placeholder="Your Email" required />
+    </div>
+    <div class="field full">
+      <label for="message2">Message</label>
+      <textarea id="message2" name="message" placeholder="Your Message" rows="5" required></textarea>
+    </div>
+  </div>
+  <div class="form-actions">
+    <button type="submit" class="btn btn-outline">SEND MESSAGE</button>
+  </div>
+</form>
+
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 Greizmen Miller. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Quick View Modal -->
+  <div id="quickView" class="modal" aria-hidden="true" role="dialog" aria-label="Quick view">
+    <div class="modal-dialog">
+      <button class="modal-close" id="quickClose" aria-label="Close">×</button>
+      <div class="modal-body">
+        <div class="modal-media"><img id="qvImage" alt="" /></div>
+        <div class="modal-info">
+          <h3 id="qvName"></h3>
+          <p id="qvTagline" class="section-copy"></p>
+          <div class="cta-row">
+            <a id="qvView" class="btn btn-outline" href="#">VIEW DETAILS</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to top -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
